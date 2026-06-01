@@ -8,3 +8,5 @@ CT01 — Partição P2: Email Não Cadastrado
   "email": "naoexiste_aluno3@email.com",
   "password": "SenhaSegura123"
 }
+
+Resultado esperado: Erro de autenticação (Email não cadastrado).
