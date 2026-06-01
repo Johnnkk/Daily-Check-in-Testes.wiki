@@ -3,7 +3,7 @@
 {
   "targetUserId": "usuario-valido-123"
 }
-´´´
+```
 Testes (Postman - aba Tests):
 ```javascript
 pm.test("Status code deve ser 201", function () {
