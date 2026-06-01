@@ -13,5 +13,5 @@ pm.test("Status code deve ser 401 ou 404", function () {
 
 pm.test("Mensagem de erro adequada", function () {
     var json = pm.response.json();
-    pm.expect(json.mensagem).to.include("não encontrado"); // ou o texto exato que a sua API retorna
+    pm.expect(json.mensagem).to.include("não encontrado"); 
 });
