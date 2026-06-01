@@ -21,7 +21,7 @@ pm.test("Mensagem de erro de usuário inexistente", function () {
 ```
 
 ### Questão 8: Relatório de Execução (Teste 2 de API - ID Inexistente)
-*Cole o bloco abaixo logo depois do Postman:*
+
 
 ```markdown
 **8. Relatório de Execução de Testes**
