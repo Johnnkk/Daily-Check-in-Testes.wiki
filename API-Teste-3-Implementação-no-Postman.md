@@ -1,6 +1,6 @@
 
 Método: POST http://localhost:3000/api/link
-Body (Raw - JSON):
+
 
 ´´´json
 {
