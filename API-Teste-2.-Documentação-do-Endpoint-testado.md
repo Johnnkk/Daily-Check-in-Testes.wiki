@@ -9,3 +9,16 @@ Body:
 {
   "targetUserId": "string"
 }
+```
+Respostas mapeadas no teste:
+
+201 Created — Convite enviado com sucesso
+```json
+{
+  "status": "sucesso",
+  "mensagem": "Convite enviado com sucesso",
+  "dados": {
+    "linkId": "link-9876",
+    "targetUserId": "usuario-valido-123"
+  }
+}
