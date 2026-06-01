@@ -11,3 +11,11 @@ Body:
   "email": "string",
   "password": "string"
 }
+
+Respostas mapeadas no teste:
+401 Unauthorized ou 404 Not Found — Email não cadastrado
+```json
+{
+  "status": "erro",
+  "mensagem": "Usuário não encontrado ou credenciais inválidas"
+}
