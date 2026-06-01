@@ -30,7 +30,7 @@ pm.test("Mensagem de erro de usuário inexistente", function () {
     * **Resultado obtido:** 404 — Not Found
     * **Status:** Aprovado
     * **Evidência (Response Body - Postman):**
-
+```
     ```json
     {
       "status": "erro",
