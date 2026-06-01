@@ -8,6 +8,7 @@
   "targetUserId": "id-que-nao-existe-999"
 }
 ```
+
 ```javascript
 pm.test("Status code deve ser 404", function () {
     pm.response.to.have.status(404);
