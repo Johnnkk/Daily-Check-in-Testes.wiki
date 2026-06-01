@@ -1,12 +1,14 @@
-Método: POST http://localhost:3000/api/auth/login
-Body (Raw - JSON) - Testando CT03 (Ambos vazios):
+**Método:** POST `http://localhost:3000/api/auth/login`
+
+**Body (Raw - JSON) - Testando CT03 (Ambos vazios):**
+
 ```json
 {
   "email": "",
   "password": ""
+}
 
 Testes (Postman - aba Tests):
-
 pm.test("Status code deve ser 400", function () {
     pm.response.to.have.status(400);
 });
