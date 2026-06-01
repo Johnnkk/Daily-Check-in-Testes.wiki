@@ -1,12 +1,12 @@
-Caso de Teste Derivado:
-CT01 — Partição P2: Email Não Cadastrado
+2. Documentação do Endpoint testado
+Endpoint: POST /api/auth/login
+Descrição: Responsável por autenticar usuários no sistema Daily Check-in.
+Requisição:
 
+Headers: Content-Type: application/json
 
-
-```json
+Body:
 {
-  "email": "naoexiste_aluno3@email.com",
-  "password": "SenhaSegura123"
+  "email": "string",
+  "password": "string"
 }
-
-Resultado esperado: Erro de autenticação (Email não cadastrado).
