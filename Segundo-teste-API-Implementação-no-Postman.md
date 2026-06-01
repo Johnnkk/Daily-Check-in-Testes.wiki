@@ -7,3 +7,12 @@
   "email": "",
   "password": ""
 }
+
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
+});
+
+pm.test("Mensagem de validação", function () {
+    var json = pm.response.json();
+    pm.expect(json.mensagem).to.eql("Email e senha são obrigatórios");
+});
