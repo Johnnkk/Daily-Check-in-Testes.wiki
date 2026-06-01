@@ -6,6 +6,7 @@ Requisição:
 Headers: Content-Type: application/json
 
 Body:
+```json
 {
   "email": "string",
   "password": "string"
