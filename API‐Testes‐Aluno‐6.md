@@ -16,5 +16,5 @@
 {
   "targetUserId": "usuario-valido-123"
 }
-
+```
 Resultado esperado: Convite de vínculo enviado com sucesso (201 Created).
