@@ -7,6 +7,3 @@
 | :--- | :--- | :--- | :--- |
 | **CT01** — Enviar convite | Alerta: Convite enviado com sucesso | Alerta: Convite enviado com sucesso | **Aprovado** |
 
-**Links para os Logs do Robot Framework:**
-* [Visualizar report.html](../blob/main/testes-ui/report.html)
-* [Visualizar log.html](../blob/main/testes-ui/log.html)
