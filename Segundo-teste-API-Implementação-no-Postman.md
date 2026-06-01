@@ -6,7 +6,7 @@ Body (Raw - JSON) - Testando CT03 (Ambos vazios):
   "password": ""
 
 Testes (Postman - aba Tests):
-```json
+
 pm.test("Status code deve ser 400", function () {
     pm.response.to.have.status(400);
 });
