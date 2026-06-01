@@ -16,3 +16,5 @@
   "email": "naoexiste@email.com",
   "password": "SenhaSegura123"
 }
+
+Resultado esperado: Erro de autenticação (Email não cadastrado).
