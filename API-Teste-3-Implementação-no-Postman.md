@@ -1,6 +1,5 @@
 
 
-´´´json
 {
   "targetUserId": "usuario-valido-123"
 }
