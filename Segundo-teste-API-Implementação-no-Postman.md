@@ -8,6 +8,7 @@
   "password": ""
 }
 
+Testes (Postman - aba Tests):
 pm.test("Status code deve ser 400", function () {
     pm.response.to.have.status(400);
 });
