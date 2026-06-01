@@ -1,3 +1,8 @@
+Caso de Teste Derivado:
+CT01 — Partição P2: Email Não Cadastrado
+
+
+
 ```json
 {
   "email": "naoexiste_aluno3@email.com",
