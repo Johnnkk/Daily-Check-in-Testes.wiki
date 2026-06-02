@@ -31,7 +31,7 @@ pm.test("Mensagem de erro de usuário inexistente", function () {
     * **Status:** Aprovado
     * **Evidência (Response Body - Postman):**
 ```
-    ```json
+   
     {
       "status": "erro",
       "mensagem": "Usuário destino não encontrado"
