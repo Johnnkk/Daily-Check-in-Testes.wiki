@@ -25,10 +25,10 @@ Bem-vindo à documentação de testes do sistema Daily Check-in. Abaixo você en
 **Responsável:** Aluno 6
 **Tela:** Vínculos
 
-* [**Cenário 1:** Enviar convite com sucesso](UI-Testes-Aluno-6#9-modelagem-de-teste-web--tabela-de-decisão-tela-de-vínculos)
+* [**Cenário 1:** Enviar convite com sucesso]
   * Modelagem (Tabela de Decisão)
   * Relatório de Execução
-* [**Cenário 2:** Erro ao enviar para ID inexistente](UI-Testes-Aluno-6#12-modelagem-de-teste-web--tabela-de-decisão-tela-de-vínculos)
+* [**Cenário 2:** Erro ao enviar para ID inexistente]
   * Modelagem (Tabela de Decisão)
   * Relatório de Execução
 
