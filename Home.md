@@ -8,12 +8,12 @@ Bem-vindo à documentação de testes do sistema Daily Check-in. Abaixo você en
 **Responsável:** Aluno 6
 **Endpoint Central:** `POST /api/link`
 
-* [**Teste 1:** Enviar convite de vínculo (Cenário de Sucesso)](API-Testes-Aluno-6#primeiro-teste-de-api-post-apilink--enviar-convite-de-vínculo)
+* [**Teste 1:** Enviar convite de vínculo (Cenário de Sucesso)]
   * Modelagem (Particionamento de Equivalência)
   * Documentação do Endpoint
   * Implementação no Postman
   * Relatório de Execução
-* [**Teste 2:** ID de usuário inexistente (Cenário de Falha)](API-Testes-Aluno-6#segundo-teste-de-api-post-apilink--id-de-usuário-inexistente)
+* [**Teste 2:** ID de usuário inexistente (Cenário de Falha)]
   * Modelagem (Tabela de Decisão)
   * Documentação do Endpoint
   * Implementação no Postman
